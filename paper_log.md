@@ -1,6 +1,6 @@
 # Paper-trading record (1x, fee+carry modeled)
 
-_PAPER (1x): 9 trades, 22% win, total -16.0% | BTC buy&hold since start -22.4%_
+_PAPER (1x): 10 trades, 30% win, total -5.7% | BTC buy&hold since start -22.8%_
 
 | entry (UTC) | exit | held h | entry $ | exit $ | price % | carry % | net % | equity x |
 |---|---|---|---|---|---|---|---|---|
@@ -13,5 +13,6 @@ _PAPER (1x): 9 trades, 22% win, total -16.0% | BTC buy&hold since start -22.4%_
 | 2026-11-18 05:51 | 2026-11-18 22:16 | 16.4 | 64,673 | 62,388 | -3.53 | -0.009 | -3.61 | 0.846 |
 | 2026-11-19 03:30 | 2026-11-21 19:20 | 63.8 | 62,944 | 60,288 | -4.22 | +0.014 | -4.28 | 0.8098 |
 | 2026-11-22 03:31 | 2026-11-24 01:37 | 46.1 | 59,234 | 61,478 | +3.79 | -0.015 | +3.7 | 0.8398 |
+| 2026-12-05 12:40 | 2026-12-07 21:02 | 56.4 | 42,384 | 47,641 | +12.4 | +0.009 | +12.34 | 0.9434 |
 
 _Net % = price move + funding carry − 0.07% cost. Paper only. Not financial advice._
