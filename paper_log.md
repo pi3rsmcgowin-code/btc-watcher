@@ -1,6 +1,6 @@
 # Paper-trading record (1x, fee+carry modeled)
 
-_PAPER (1x): 12 trades, 25% win, total -15.9% | BTC buy&hold since start -26.9%_
+_PAPER (1x): 12 trades, 25% win, total -15.9% | BTC buy&hold since start -27.4%_
 
 | entry (UTC) | exit | held h | entry $ | exit $ | price % | carry % | net % | equity x |
 |---|---|---|---|---|---|---|---|---|
